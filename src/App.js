@@ -1,15 +1,19 @@
-import logo from './logo.svg';
 import 'bootstrap/dist/css/bootstrap.min.css';
-import {Button} from "react-bootstrap"
+import Sidebar from "./components/Sidebar";
+import Dashboard from "./pages/Dashboard";
 import './styles/global.scss';
+import {Route, Router, Routes} from "react-router-dom";
+
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <Button className="btn" variant="primary">button</Button>
-      </header>
-    </div>
+      <div>
+        <Sidebar/>
+        <div>
+          <Routes>
+            <Route path="/" element={<Dashboard/>}></Route>
+          </Routes>
+        </div>
+      </div>
   );
 }
 
