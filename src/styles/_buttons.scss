@@ -1,0 +1,18 @@
+@import 'variables';
+
+
+.btn-primary {
+    background-color: pink;
+    border-color: pink;
+
+}
+
+.btn-secondary-custom {
+    background-color: $secondary-color;
+    border-color: $secondary-color;
+
+    &:hover {
+        background-color: darken($secondary-color, 7%);
+        border-color: darken($secondary-color, 7%);
+    }
+}
