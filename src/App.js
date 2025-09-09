@@ -1,26 +1,19 @@
 import 'bootstrap/dist/css/bootstrap.min.css';
-import Sidebar from "./components/Sidebar";
 import Dashboard from "./pages/Dashboard";
 import 'bootstrap-icons/font/bootstrap-icons.css'
 import './styles/global.scss';
 import {Route, Routes} from "react-router-dom";
-import MobileBar from './components/MobileBar';
+import Layout from "./components/Layout"
 
 function App() {
   return (
-      <div>
+     
+      <Routes>
+        <Route element={<Layout/>}>
+          <Route path="/" element={<Dashboard/>}></Route>
+        </Route>
+      </Routes>
         
-
-        {/*Sidebar auf großen Bildschirmen sichtbar*/}
-        <div>
-          <Routes>
-            <Route path="/" element={<Dashboard/>}></Route>
-          </Routes>
-        </div>
-        {/*Sidebar auf kleine Bildschirmen sichtbar*/}
-        <MobileBar/>
-        
-      </div>
   );
 }
 

@@ -3,7 +3,7 @@ import "../styles/_navbar.scss"
 
 export default function MobileSidebar() {
     return(
-    <Navbar className="custom-navbar fixed-bottom">
+    <Navbar className="custom-navbar fixed-bottom d-md-none">
         
         <Container class="fluid">
             <Nav.Item>
