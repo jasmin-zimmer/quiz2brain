@@ -4,8 +4,8 @@ import "../styles/_sidebar.scss"
 
 export default function Sidebar() {
     return (
-        <div>
-            <Navbar className="flex-column custom-sidebar d-none d-md-block">
+        <div className=" bg-green-300">
+            <Navbar className="flex-column custom-sidebar expand">
                 <Container>
                     
                 </Container>

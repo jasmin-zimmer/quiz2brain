@@ -1,6 +1,6 @@
 export default function Dashboard() {
 
     return(
-      <div>Dashboard</div>
+      <div className=" bg-pink-300">Dashboard</div>
     )
 }
