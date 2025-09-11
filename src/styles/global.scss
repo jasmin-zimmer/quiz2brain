@@ -1,4 +1,10 @@
 @import './variables';
 
+body {
+    background-color: var($body-bg);
+}
+
+
+
 
 @import "../../node_modules/bootstrap/scss/bootstrap.scss";

@@ -1,28 +1,63 @@
 $card-bg: #FFFFFF;
-
-$body-bg: #F8F7F3;
+$body-bg: #F8F8F6;
 $body-secondary-bg: #FFFFFF;
 $body-color: #4E4E4E;
-$mobileNav-bg: #E2E0DC;
+$font-family-sans-serif: 'Plus Jakarta Sans', sans-serif;
 
-$font-family-sans-serif: 'Poppins', sans-serif;
-$font-size-sm: 0.875rem;
-$font-size-lg: 1rem;
-$font-sizes: (
-    1: 1.563rem,
-    2: 1.125rem,
 
+$h1-font-size: 1.5rem;
+$h1-font-weight: 700;
+$h2-font-size: 1.25rem;
+
+
+
+//Map für Schriftgrößen
+$typography: (
+    "p-large": 1.25rem,
+    "p-normal": 1rem,
+    "p-small": 0.825rem,
+    "p-xsmall": 0.75rem
 );
 
+@each $tag, $size in $typography {
+    #{$tag} {
+        font-size: $size;
+    }
+}
 
+//neutrale Farben
+$card-bg: #FFFFFF;
+$body-bg: #F8F8F6;
+$body-secondary-bg: #FFFFFF;
 
-
-$theme-colors: (
-    "green": #388074,
-    "pink": #EA6D83,
-    "yellow": #F1B02E,
-    "beige":#F8F7F3,
-    "white":#FFFFFF
+//Map für Akzentfarben
+$accent-colors: (
+    "green": (100:#BFDAD4,
+        300:#7EBBB0,
+        500:#388074,
+        700:#357064),
+    "pink": (100:#F8C8D2,
+        300:#F6A5B4,
+        500:#EC6A84,
+        700:#C44C62),
+    "yellow": (100:#FAE3B9,
+        300:#F9D78C,
+        500:#F4B13D,
+        700:#D99A32),
+    "blue": (100:#B7D9F5,
+        300:#639ECE,
+        500:#447CA9,
+        700:#30628B),
+    "purple": (100:#ECD1F6,
+        300:#CE99E3,
+        500:#A569BD,
+        700:#86519A)
 );
-$bg-color: #F8F7F3;
-$success: #664ece;
+
+@each $name, $shades in $accent-colors {
+    @each $shade, $value in $shades {
+        .bg-#{$name}-#{$shade} {
+            background-color: $value;
+        }
+    }
+}
