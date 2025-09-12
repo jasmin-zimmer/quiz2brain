@@ -5,8 +5,6 @@ $body-color: #4E4E4E;
 $nav-link-color: #4E4E4E;
 $font-family-sans-serif: 'Poppins', sans-serif;
 
-
-
 $h1-font-size: 1.5rem;
 $h1-font-weight: 700;
 $h2-font-size: 1.25rem;
@@ -22,7 +20,7 @@ $typography: (
 );
 
 @each $tag, $size in $typography {
-    #{$tag} {
+    .#{$tag} {
         font-size: $size;
     }
 }

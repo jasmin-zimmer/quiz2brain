@@ -4,6 +4,10 @@ body {
     background-color: var($body-bg);
 }
 
+.container {
+    background-color: $card-bg;
+}
+
 .layout-container {
     width: 100%;
     max-width: 1300px;
