@@ -26,7 +26,7 @@ export default function Sidebar() {
                         <Nav className="flex-column">
                             
                             <Nav.Item>
-                                <CustomButton color="bg-green-100" className="mb-3">
+                                <CustomButton color="green-300" className="mb-3">
                                     <Nav.Link class="nav-link active mb-0" aria-current="page" as={Link} to="/"><i class="bi bi-plus-lg h4 me-2"></i>Neues Quiz</Nav.Link>
                                 </CustomButton>
                                 

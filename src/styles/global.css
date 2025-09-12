@@ -18,140 +18,140 @@ p-xsmall {
 .bg-green-100 {
   background-color: #BFDAD4;
 }
-.bg-green-100 :hover {
+.bg-green-100:hover {
   background-color: #9fc7be;
 }
 
 .bg-green-300 {
   background-color: #7EBBB0;
 }
-.bg-green-300 :hover {
+.bg-green-300:hover {
   background-color: #5da99c;
 }
 
 .bg-green-500 {
   background-color: #388074;
 }
-.bg-green-500 :hover {
+.bg-green-500:hover {
   background-color: #285d54;
 }
 
 .bg-green-700 {
   background-color: #357064;
 }
-.bg-green-700 :hover {
+.bg-green-700:hover {
   background-color: #254d45;
 }
 
 .bg-pink-100 {
   background-color: #F8C8D2;
 }
-.bg-pink-100 :hover {
+.bg-pink-100:hover {
   background-color: #f29bad;
 }
 
 .bg-pink-300 {
   background-color: #F6A5B4;
 }
-.bg-pink-300 :hover {
+.bg-pink-300:hover {
   background-color: #f1778d;
 }
 
 .bg-pink-500 {
   background-color: #EC6A84;
 }
-.bg-pink-500 :hover {
+.bg-pink-500:hover {
   background-color: #e63d5f;
 }
 
 .bg-pink-700 {
   background-color: #C44C62;
 }
-.bg-pink-700 :hover {
+.bg-pink-700:hover {
   background-color: #a6374b;
 }
 
 .bg-yellow-100 {
   background-color: #FAE3B9;
 }
-.bg-yellow-100 :hover {
+.bg-yellow-100:hover {
   background-color: #f7d089;
 }
 
 .bg-yellow-300 {
   background-color: #F9D78C;
 }
-.bg-yellow-300 :hover {
+.bg-yellow-300:hover {
   background-color: #f6c65c;
 }
 
 .bg-yellow-500 {
   background-color: #F4B13D;
 }
-.bg-yellow-500 :hover {
+.bg-yellow-500:hover {
   background-color: #f09d0e;
 }
 
 .bg-yellow-700 {
   background-color: #D99A32;
 }
-.bg-yellow-700 :hover {
+.bg-yellow-700:hover {
   background-color: #b67e22;
 }
 
 .bg-blue-100 {
   background-color: #B7D9F5;
 }
-.bg-blue-100 :hover {
+.bg-blue-100:hover {
   background-color: #8ac1ef;
 }
 
 .bg-blue-300 {
   background-color: #639ECE;
 }
-.bg-blue-300 :hover {
+.bg-blue-300:hover {
   background-color: #3d86c1;
 }
 
 .bg-blue-500 {
   background-color: #447CA9;
 }
-.bg-blue-500 :hover {
+.bg-blue-500:hover {
   background-color: #356185;
 }
 
 .bg-blue-700 {
   background-color: #30628B;
 }
-.bg-blue-700 :hover {
+.bg-blue-700:hover {
   background-color: #234765;
 }
 
 .bg-purple-100 {
   background-color: #ECD1F6;
 }
-.bg-purple-100 :hover {
+.bg-purple-100:hover {
   background-color: #daa6ee;
 }
 
 .bg-purple-300 {
   background-color: #CE99E3;
 }
-.bg-purple-300 :hover {
+.bg-purple-300:hover {
   background-color: #bb71d8;
 }
 
 .bg-purple-500 {
   background-color: #A569BD;
 }
-.bg-purple-500 :hover {
+.bg-purple-500:hover {
   background-color: #8e4aa9;
 }
 
 .bg-purple-700 {
   background-color: #86519A;
 }
-.bg-purple-700 :hover {
+.bg-purple-700:hover {
   background-color: #693f79;
 }
 
@@ -162,6 +162,86 @@ body {
 .layout-container {
   width: 100%;
   max-width: 1300px;
+}
+
+.btn-green-100 {
+  background-color: #BFDAD4;
+}
+
+.btn-green-300 {
+  background-color: #7EBBB0;
+}
+
+.btn-green-500 {
+  background-color: #388074;
+}
+
+.btn-green-700 {
+  background-color: #357064;
+}
+
+.btn-pink-100 {
+  background-color: #F8C8D2;
+}
+
+.btn-pink-300 {
+  background-color: #F6A5B4;
+}
+
+.btn-pink-500 {
+  background-color: #EC6A84;
+}
+
+.btn-pink-700 {
+  background-color: #C44C62;
+}
+
+.btn-yellow-100 {
+  background-color: #FAE3B9;
+}
+
+.btn-yellow-300 {
+  background-color: #F9D78C;
+}
+
+.btn-yellow-500 {
+  background-color: #F4B13D;
+}
+
+.btn-yellow-700 {
+  background-color: #D99A32;
+}
+
+.btn-blue-100 {
+  background-color: #B7D9F5;
+}
+
+.btn-blue-300 {
+  background-color: #639ECE;
+}
+
+.btn-blue-500 {
+  background-color: #447CA9;
+}
+
+.btn-blue-700 {
+  background-color: #30628B;
+}
+
+.btn-purple-100 {
+  background-color: #ECD1F6;
+}
+
+.btn-purple-300 {
+  background-color: #CE99E3;
+}
+
+.btn-purple-500 {
+  background-color: #A569BD;
+}
+
+.btn-purple-700 {
+  background-color: #86519A;
 }
 
 /*!

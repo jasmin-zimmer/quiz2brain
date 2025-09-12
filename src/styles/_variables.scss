@@ -60,10 +60,21 @@ $accent-colors: (
     @each $shade, $value in $shades {
         .bg-#{$name}-#{$shade} {
             background-color: $value;
+        }
+    }
+}
+
+
+@each $name, $shades in $accent-colors {
+    @each $shade, $value in $shades {
+        .btn-#{$name}-#{$shade} {
+            background-color: $value;
 
             &:hover {
-                background-color: darken($value, 10%);
+                background-color: darken($color: $value, $amount: 15%);
             }
         }
+
+
     }
 }
