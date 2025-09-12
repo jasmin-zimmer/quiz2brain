@@ -6,13 +6,11 @@ body {
 
 .layout-container {
     width: 100%;
-    max-width: 1200px;
-    margin: 0 auto;
+    max-width: 1300px;
 
-    @media screen and (min-width: 768px) {
-        padding: 0 1rem;
-    }
 }
+
+
 
 
 @import "../../node_modules/bootstrap/scss/bootstrap.scss";

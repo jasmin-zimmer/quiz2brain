@@ -2,5 +2,19 @@
 
 .custom-sidebar {
     background-color: $body-secondary-bg;
+    max-width: 220px;
 
+
+
+    .logo_container {
+        display: flex;
+
+        img {
+            width: 30px;
+        }
+    }
+}
+
+.nav-link {
+    padding: 1rem;
 }

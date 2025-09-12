@@ -3,7 +3,8 @@ $body-bg: #F8F8F6;
 $body-secondary-bg: #FFFFFF;
 $body-color: #4E4E4E;
 $nav-link-color: #4E4E4E;
-$font-family-sans-serif: 'Plus Jakarta Sans', sans-serif;
+$font-family-sans-serif: 'Poppins', sans-serif;
+
 
 
 $h1-font-size: 1.5rem;
@@ -59,6 +60,10 @@ $accent-colors: (
     @each $shade, $value in $shades {
         .bg-#{$name}-#{$shade} {
             background-color: $value;
+
+            &:hover {
+                background-color: darken($value, 10%);
+            }
         }
     }
 }

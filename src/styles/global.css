@@ -18,81 +18,141 @@ p-xsmall {
 .bg-green-100 {
   background-color: #BFDAD4;
 }
+.bg-green-100 :hover {
+  background-color: #9fc7be;
+}
 
 .bg-green-300 {
   background-color: #7EBBB0;
+}
+.bg-green-300 :hover {
+  background-color: #5da99c;
 }
 
 .bg-green-500 {
   background-color: #388074;
 }
+.bg-green-500 :hover {
+  background-color: #285d54;
+}
 
 .bg-green-700 {
   background-color: #357064;
+}
+.bg-green-700 :hover {
+  background-color: #254d45;
 }
 
 .bg-pink-100 {
   background-color: #F8C8D2;
 }
+.bg-pink-100 :hover {
+  background-color: #f29bad;
+}
 
 .bg-pink-300 {
   background-color: #F6A5B4;
+}
+.bg-pink-300 :hover {
+  background-color: #f1778d;
 }
 
 .bg-pink-500 {
   background-color: #EC6A84;
 }
+.bg-pink-500 :hover {
+  background-color: #e63d5f;
+}
 
 .bg-pink-700 {
   background-color: #C44C62;
+}
+.bg-pink-700 :hover {
+  background-color: #a6374b;
 }
 
 .bg-yellow-100 {
   background-color: #FAE3B9;
 }
+.bg-yellow-100 :hover {
+  background-color: #f7d089;
+}
 
 .bg-yellow-300 {
   background-color: #F9D78C;
+}
+.bg-yellow-300 :hover {
+  background-color: #f6c65c;
 }
 
 .bg-yellow-500 {
   background-color: #F4B13D;
 }
+.bg-yellow-500 :hover {
+  background-color: #f09d0e;
+}
 
 .bg-yellow-700 {
   background-color: #D99A32;
+}
+.bg-yellow-700 :hover {
+  background-color: #b67e22;
 }
 
 .bg-blue-100 {
   background-color: #B7D9F5;
 }
+.bg-blue-100 :hover {
+  background-color: #8ac1ef;
+}
 
 .bg-blue-300 {
   background-color: #639ECE;
+}
+.bg-blue-300 :hover {
+  background-color: #3d86c1;
 }
 
 .bg-blue-500 {
   background-color: #447CA9;
 }
+.bg-blue-500 :hover {
+  background-color: #356185;
+}
 
 .bg-blue-700 {
   background-color: #30628B;
+}
+.bg-blue-700 :hover {
+  background-color: #234765;
 }
 
 .bg-purple-100 {
   background-color: #ECD1F6;
 }
+.bg-purple-100 :hover {
+  background-color: #daa6ee;
+}
 
 .bg-purple-300 {
   background-color: #CE99E3;
+}
+.bg-purple-300 :hover {
+  background-color: #bb71d8;
 }
 
 .bg-purple-500 {
   background-color: #A569BD;
 }
+.bg-purple-500 :hover {
+  background-color: #8e4aa9;
+}
 
 .bg-purple-700 {
   background-color: #86519A;
+}
+.bg-purple-700 :hover {
+  background-color: #693f79;
 }
 
 body {
@@ -101,13 +161,7 @@ body {
 
 .layout-container {
   width: 100%;
-  max-width: 1200px;
-  margin: 0 auto;
-}
-@media screen and (min-width: 768px) {
-  .layout-container {
-    padding: 0 1rem;
-  }
+  max-width: 1300px;
 }
 
 /*!
@@ -182,7 +236,7 @@ body {
   --bs-dark-border-subtle: #adb5bd;
   --bs-white-rgb: 255, 255, 255;
   --bs-black-rgb: 0, 0, 0;
-  --bs-font-sans-serif: "Plus Jakarta Sans", sans-serif;
+  --bs-font-sans-serif: "Poppins", sans-serif;
   --bs-font-monospace: SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
   --bs-gradient: linear-gradient(180deg, rgba(255, 255, 255, 0.15), rgba(255, 255, 255, 0));
   --bs-body-font-family: var(--bs-font-sans-serif);
